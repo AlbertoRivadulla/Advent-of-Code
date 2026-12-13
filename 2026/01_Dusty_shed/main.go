@@ -31,9 +31,9 @@ func getIDs(inputFileName string) ([]int, error) {
 		ids = append(ids, thisId)
 	}
 
-    if err := scanner.Err(); err != nil {
+	if err := scanner.Err(); err != nil {
 		return nil, err
-    }
+	}
 
 	return ids, nil
 }
